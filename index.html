@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Safa Berberoğlu - Computer Engineering Portfolio</title>
+    <title>Safa Berberoğlu - Portfolio</title>
+    <meta name="theme-color" content="#100b16">
     <meta name="description" content="Safa Berberoğlu: bilgisayar mühendisliği öğrencisi. Mobil, web, IoT ve oyun projeleri.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://safaberberoglu.dev/">
@@ -13,6 +14,7 @@
     <meta name="twitter:card" content="summary">
     <link rel="icon" type="image/png" href="programmer.png">
     <link rel="stylesheet" href="style.css">
+    <script>document.documentElement.className = 'js';</script>
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-7N4E5SL2SE"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
@@ -23,100 +25,136 @@
 </head>
 <body>
 
-  <div class="lang-switcher">
-    <button onclick="changeLanguage('tr')" id="btn-tr" class="lang-btn">
-      <img src="flags/tr.svg" alt="Türkçe">
-    </button>
-    <button onclick="changeLanguage('en')" id="btn-en" class="lang-btn">
-      <img src="flags/gb.svg" alt="English">
-    </button>
-  </div>
-
-  <header>
-    <div class="profile-container">
-      <img src="image.png" alt="safa" class="profile-img">
+  <nav class="nav">
+    <a class="brand" href="#top">SB_</a>
+    <ul>
+      <li><a href="#projects" data-i18n="nav_projects">Projeler</a></li>
+      <li><a href="#articles" data-i18n="nav_writing">Yazılar</a></li>
+      <li><a href="#badges" data-i18n="nav_badges">Rozetler</a></li>
+      <li><a href="#contact" data-i18n="nav_contact">İletişim</a></li>
+    </ul>
+    <div class="lang-switcher">
+      <button type="button" onclick="changeLanguage('tr')" id="btn-tr" class="lang-btn"><img src="flags/tr.svg" alt="Türkçe"></button>
+      <button type="button" onclick="changeLanguage('en')" id="btn-en" class="lang-btn"><img src="flags/gb.svg" alt="English"></button>
     </div>
-    
-    <h1>Safa Berberoğlu<span class="blinking-cursor">_</span></h1>
-    <h2 data-i18n="title">Bilgisayar Mühendisliği Öğrencisi</h2>
-    <p data-i18n="about">Fiziksel dünya ile dijital dünya arasında köprüler kuran, çok yönlü bir geliştiriciyim. Projelerimde Mobil, Web ve IoT teknolojilerini dengeli bir şekilde harmanlıyorum. Bir gün mikrodenetleyicilerle donanım seviyesinde kod yazarken, ertesi gün modern mobil arayüzler tasarlıyor veya veritabanı mimarileri kurguluyorum. Sürekli öğrenmeye ve farklı platformlar arasında esnekçe geçiş yapmaya odaklıyım.</p>
-    
-    <a href="Safa_Berberoglu_cv.pdf" download class="btn" data-i18n="btn_cv">📄 CV'mi İndir</a>
-    <a href="mailto:work@safaberberoglu.dev" class="btn" data-i18n="btn_contact">✉️ İletişime Geç</a>
+  </nav>
+
+  <header class="stage" id="top">
+    <canvas aria-hidden="true"></canvas>
+    <div class="stage-text">
+      <img src="image.png" alt="Safa Berberoğlu" class="avatar" width="112" height="112">
+      <h1>Safa Berberoğlu<span class="cursor">_</span></h1>
+      <p class="role" data-i18n="title">Bilgisayar Mühendisliği Öğrencisi</p>
+      <p class="intro" data-i18n="about">Mobil, web, gömülü sistem ve oyun geliştiriyorum. Mikrodenetleyiciden piksel dünyalarına.</p>
+      <div class="actions">
+        <a href="#projects" class="btn" data-i18n="btn_projects">Projelerim</a>
+        <a href="Safa_Berberoglu_cv.pdf" download class="btn ghost" data-i18n="btn_cv">CV'mi İndir</a>
+        <button type="button" data-play hidden class="btn ghost" data-i18n="btn_play">Oynamak ister misin?</button>
+      </div>
+    </div>
   </header>
 
-  <section id="projects">
-      <h2 data-i18n="projects_heading">Seçili Projeler & Çalışmalar</h2>
-
-      <div class="project-card">
-          <h3 data-i18n="game_title">Cinder Road</h3>
-          <p data-i18n="game_desc">Godot ile geliştirdiğim piksel sanat aksiyon platform oyunu: 5 bölüm, 5 boss ve yerel ağda 1'e 1 düello. Android için, Google Play'de yakında.</p>
-          <div class="tech-tags">
-              <span class="tech-tag">Godot</span>
-              <span class="tech-tag">GDScript</span>
-              <span class="tech-tag">Android</span>
+  <main class="wrap">
+    <section id="projects">
+      <h2 data-platform data-i18n="projects_heading">Seçili Projeler &amp; Çalışmalar</h2>
+      <div class="grid">
+        <article class="card featured reveal" data-platform data-star>
+          <img src="cinder-road/img/village.jpg" alt="Cinder Road" width="1280" height="720">
+          <div>
+            <h3 data-i18n="game_title">Cinder Road</h3>
+            <p data-i18n="game_desc">Godot ile geliştirdiğim piksel sanat aksiyon platform oyunu: 5 bölüm, 5 boss ve yerel ağda 1'e 1 düello. Android için, Google Play'de yakında.</p>
+            <div class="tags"><span class="tag">Godot</span><span class="tag">GDScript</span><span class="tag">Android</span></div>
+            <a href="cinder-road/" class="btn" data-i18n="game_link">Oyun Sayfasına Git</a>
           </div>
-          <a href="cinder-road/" class="btn" data-i18n="game_link">🎮 Oyun Sayfasına Git</a>
-      </div>
+        </article>
 
-      <div class="project-card">
-          <h3 data-i18n="project_1_title">NodeMCU akıllı kumanda projesi</h3> 
+        <article class="card reveal" data-platform>
+          <h3 data-i18n="project_5_title">AWS Racer</h3>
+          <p data-i18n="project_5_desc">Telefonu kumandaya çeviren, tarayıcıda gerçek zamanlı yarış oyunu. QR kodu okut, telefonunla oyna; skorlar bulutta. Etkinlik standı için geliştirdim.</p>
+          <div class="tags"><span class="tag">JavaScript</span><span class="tag">AWS IoT Core</span><span class="tag">Lambda</span><span class="tag">DynamoDB</span><span class="tag">Cognito</span></div>
+          <div class="links"><a class="btn" href="https://main.d308ipxr84hxtz.amplifyapp.com/Monitor.html" target="_blank" rel="noopener" data-i18n="demo_link">Canlı Demo</a><a class="btn ghost" href="https://github.com/Safa67/aws-racer" target="_blank" rel="noopener" data-i18n="code_link">GitHub</a></div>
+        </article>
+
+
+        <article class="card reveal" data-platform>
+          <h3 data-i18n="project_7_title">Yerel RAG Uygulaması</h3>
+          <p data-i18n="project_7_desc">Belgelerine soru sorabildiğin, tamamen kendi bilgisayarında çalışan RAG uygulaması. Microsoft Summer School 2025 bitirme projem.</p>
+          <div class="tags"><span class="tag">Python</span><span class="tag">Streamlit</span><span class="tag">LangChain</span><span class="tag">ChromaDB</span><span class="tag">Ollama</span></div>
+          <div class="links"><a class="btn ghost" href="https://github.com/Safa67/building-local-rag-foundry" target="_blank" rel="noopener" data-i18n="code_link">GitHub</a></div>
+        </article>
+
+        <article class="card reveal" data-platform data-star>
+          <h3 data-i18n="project_1_title">NodeMCU Akıllı Kumanda</h3>
           <p data-i18n="project_1_desc">Flutter ile tasarladığım mobil uygulama üzerinden kullanıcıdan alınan komutların NodeMCU mikrodenetleyici kartı ile IR ledine gönderilerek IR sensörlü cihazın kontrolü. Ayrıca bu projede doğru sinyali elde ederek istediğin herhangi bir IR senörlü cihaza komut gönderebilirsin.</p>
-          <div class="tech-tags">
-              <span class="tech-tag" data-i18n="project_1_tag_1">C++</span>
-              <span class="tech-tag" data-i18n="project_1_tag_2">NodeMCU</span>
-              <span class="tech-tag" data-i18n="project_1_tag_3">Flutter</span>
-              <span class="tech-tag" data-i18n="project_1_tag_4">IoT / Donanım</span>
-          </div>
-      </div>
+          <div class="tags"><span class="tag" data-i18n="project_1_tag_1">C++</span><span class="tag" data-i18n="project_1_tag_2">NodeMCU</span><span class="tag" data-i18n="project_1_tag_3">Flutter</span><span class="tag" data-i18n="project_1_tag_4">IoT / Donanım</span></div>
+        </article>
 
-      <div class="project-card">
+        <article class="card reveal" data-platform>
           <h3 data-i18n="project_2_title">DevDiary</h3>
           <p data-i18n="project_2_desc">Yazılım geliştirme süreçlerinde alınan günlük notları API üzerinden veritabanına kaydeden, hiçbir dış servise ihtiyaç duymadan yerel LLM (Llama 3.2) ile bu notları analiz eden ve zamanlanmış görevlerle (cron job) otomatik haftalık raporlar oluşturan full-stack akıllı not defteri.</p>
-          <div class="tech-tags">
-              <span class="tech-tag" data-i18n="project_2_tag_1">Python & FastAPI</span>
-              <span class="tech-tag" data-i18n="project_2_tag_2">SQLite & SQLAlchemy</span>
-              <span class="tech-tag" data-i18n="project_2_tag_3">Llama 3.2</span>
-              <span class="tech-tag" data-i18n="project_2_tag_4">Vanilla JS</span>
-              <span class="tech-tag" data-i18n="project_2_tag_5">Otomasyon (Cron Job)</span>
-              <span class="tech-tag" data-i18n="project_2_tag_6">Full-Stack Geliştirme</span>
-          </div>
-      </div>
-      
-      <div class="project-card">
+          <div class="tags"><span class="tag" data-i18n="project_2_tag_1">Python &amp; FastAPI</span><span class="tag" data-i18n="project_2_tag_2">SQLite &amp; SQLAlchemy</span><span class="tag" data-i18n="project_2_tag_3">Llama 3.2</span><span class="tag" data-i18n="project_2_tag_4">Vanilla JS</span><span class="tag" data-i18n="project_2_tag_5">Otomasyon (Cron Job)</span><span class="tag" data-i18n="project_2_tag_6">Full-Stack Geliştirme</span></div>
+          <div class="links"><a class="btn ghost" href="https://github.com/Safa67/devdiary" target="_blank" rel="noopener" data-i18n="code_link">GitHub</a></div>
+        </article>
+
+        <article class="card reveal" data-platform>
           <h3 data-i18n="project_3_title">Examify</h3>
           <p data-i18n="project_3_desc">Flutter çalışma ortamı üzerinde çalışan kullanıcıların sınav sonuçlarındaki değişimleri görebilecekleri, yapay zekaya soru sorabilecekleri, not alabilecekleri, hesap oluşturup istedikleri mobil cihazdan giriş yapbilecekleri bir sınava hazırlık mobil uygulaması.</p>
-          <div class="tech-tags">
-              <span class="tech-tag" data-i18n="project_3_tag_1">Flutter</span>
-              <span class="tech-tag" data-i18n="project_3_tag_2">Dart</span>
-              <span class="tech-tag" data-i18n="project_3_tag_3">Firebase</span>
-              <span class="tech-tag" data-i18n="project_3_tag_4">API Integration</span>
-              <span class="tech-tag" data-i18n="project_3_tag_5">Llama</span>
-              <span class="tech-tag" data-i18n="project_3_tag_6">Mobil Uygulama Geliştirme</span>
-          </div>
-      </div>
-    
-     <div class="project-card">
-          <h3 data-i18n="project_4_title">Arduino & Bluetooth Araç Atölyesi</h3>
-          <p data-i18n="project_4_desc">80 kişilik bir gruba uygulamalı olarak verilen Arduino ile Bluetooth kontrollü araç geliştirme eğitimi.</p>
-          <div class="tech-tags">
-              <span class="tech-tag" data-i18n="project_4_tag_1">Arduino</span>
-               <span class="tech-tag" data-i18n="project_4_tag_2">C++</span>
-               <span class="tech-tag" data-i18n="project_4_tag_3">Elektronik Devre Tasarımı</span>
-               <span class="tech-tag" data-i18n="project_4_tag_4">Eğitmenlik / Liderlik</span>
-          </div>
-      </div>
-  </section>
+          <div class="tags"><span class="tag" data-i18n="project_3_tag_1">Flutter</span><span class="tag" data-i18n="project_3_tag_2">Dart</span><span class="tag" data-i18n="project_3_tag_3">Firebase</span><span class="tag" data-i18n="project_3_tag_4">API Entegrasyonu</span><span class="tag" data-i18n="project_3_tag_5">Llama</span><span class="tag" data-i18n="project_3_tag_6">Mobil Uygulama Geliştirme</span></div>
+        </article>
 
-  <section id="articles">
-    <h2 data-i18n="writing_heading"> Yazılarım & Makaleler </h2>
-    
-    <div class="project-card">
-    <h3 data-i18n="writing_1_title">Arduino Nedir? Gömülü Sistemlere Yeni Başlayanlar İçin Anlaşılır Rehber</h3>
-    <p data-i18n="writing_1_desc">Arduino’nun ne olduğu, nasıl çalıştığı ve neden gömülü sistemlere başlamak için en popüler platformlardan biri olduğunu bu yazıda basit ve anlaşılır şekilde anlattım.</p>
-    <a href="https://medium.com/@safa.b6700/arduino-nedir-g%C3%B6m%C3%BCl%C3%BC-sistemlere-yeni-ba%C5%9Flayanlar-i%CC%87%C3%A7in-anla%C5%9F%C4%B1l%C4%B1r-rehber-a866250715fe" target="_blank" class="btn" data-i18n="writing_1_link">🔗 Yazıma Git</a>
+        <article class="card reveal" data-platform data-star>
+          <h3 data-i18n="project_4_title">Arduino &amp; Bluetooth Araç Atölyesi</h3>
+          <p data-i18n="project_4_desc">80 kişilik bir gruba uygulamalı olarak verilen Arduino ile Bluetooth kontrollü araç geliştirme eğitimi.</p>
+          <div class="tags"><span class="tag" data-i18n="project_4_tag_1">Arduino</span><span class="tag" data-i18n="project_4_tag_2">C++</span><span class="tag" data-i18n="project_4_tag_3">Elektronik Devre Tasarımı</span><span class="tag" data-i18n="project_4_tag_4">Eğitmenlik / Liderlik.</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="articles">
+      <h2 data-platform data-i18n="writing_heading">Yazılarım &amp; Makaleler</h2>
+      <article class="card reveal" data-platform data-star>
+        <h3 data-i18n="writing_1_title">Arduino Nedir? Gömülü Sistemlere Yeni Başlayanlar İçin Anlaşılır Rehber</h3>
+        <p data-i18n="writing_1_desc">Arduino’nun ne olduğu, nasıl çalıştığı ve neden gömülü sistemlere başlamak için en popüler platformlardan biri olduğunu bu yazıda basit ve anlaşılır şekilde anlattım.</p>
+        <a href="https://medium.com/@safa.b6700/arduino-nedir-g%C3%B6m%C3%BCl%C3%BC-sistemlere-yeni-ba%C5%9Flayanlar-i%CC%87%C3%A7in-anla%C5%9F%C4%B1l%C4%B1r-rehber-a866250715fe" target="_blank" rel="noopener" class="btn" data-i18n="writing_1_link">Yazıma Git</a>
+      </article>
+    </section>
+
+    <section id="badges">
+      <h2 data-platform data-i18n="badges_heading">Rozetler</h2>
+      <div class="grid">
+        <a class="card badge reveal" data-platform data-star href="https://www.credly.com/badges/6ff77afe-1e74-404c-b548-df29f31858cc" target="_blank" rel="noopener">
+          <img src="https://images.credly.com/size/340x340/images/68fdcd60-3f31-4a24-b87a-90110ab11ee9/blob" alt="" width="112" height="112" loading="lazy">
+          <div><strong>AWS Cloud Club Core Team</strong><span>AWS Community</span><em data-i18n="badge_link">Credly'de doğrula</em></div>
+        </a>
+
+        <a class="card badge reveal" data-platform data-star href="https://www.credly.com/badges/641ca09d-adb9-4a20-b4cf-438ef4a62b20" target="_blank" rel="noopener">
+          <img src="https://images.credly.com/size/340x340/images/30816e43-2550-4e1c-be22-3f03c5573bb9/blob" alt="" width="112" height="112" loading="lazy">
+          <div><strong>AWS Cloud Quest: Cloud Practitioner (Training Badge)</strong><span>Amazon Web Services Training and Certification</span><em data-i18n="badge_link">Credly'de doğrula</em></div>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <h2 data-platform data-i18n="footer_line">Birlikte bir şeyler yapalım.</h2>
+    <div class="actions">
+      <a href="mailto:work@safaberberoglu.dev" class="btn" data-i18n="btn_contact">İletişime Geç</a>
+      <a class="btn ghost" href="https://github.com/Safa67" target="_blank" rel="noopener">GitHub</a>
     </div>
-  </section>
+    <small>safaberberoglu.dev</small>
+  </footer>
+
+  <canvas class="play-layer" aria-hidden="true" hidden></canvas>
+  <div class="hud" hidden>
+    <span><span data-i18n="hud_stars">Yıldız</span> <b data-count></b></span>
+    <span class="hud-hint" data-i18n="hud_hint">← → yürü, ↑ zıpla, ↓ in, Esc çık</span>
+    <a href="cinder-road/" data-done hidden data-i18n="hud_done">Hepsi sende! Asıl oyuna bak</a>
+    <button type="button" data-exit data-i18n="hud_exit">Çık</button>
+  </div>
+  <div class="pad" hidden>
+    <div><button type="button" data-key="left" aria-label="Left">&#9664;</button><button type="button" data-key="right" aria-label="Right">&#9654;</button></div>
+    <div><button type="button" data-key="down" aria-label="Down">&#9660;</button><button type="button" data-key="up" aria-label="Jump">&#9650;</button></div>
+  </div>
 
   <script>
     async function loadLanguage(lang) {
@@ -158,10 +196,7 @@
       loadLanguage(savedLang); 
     });
   </script>
-
-<div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="6ff77afe-1e74-404c-b548-df29f31858cc" data-share-badge-host="https://www.credly.com"></div>
-
-<div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="641ca09d-adb9-4a20-b4cf-438ef4a62b20" data-share-badge-host="https://www.credly.com"></div><script type="text/javascript" async src="https://cdn.credly.com/assets/utilities/embed.js"></script>
+  <script src="scene.js"></script>
 
 </body>
 </html>

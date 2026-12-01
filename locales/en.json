@@ -1,23 +1,19 @@
 {
   "name": "Safa Berberoğlu",
   "title": "Computer Engineering Student",
-  "about": "I am a versatile developer building bridges between the physical and digital worlds. In my projects, I maintain a balanced blend of Mobile, Web, and IoT technologies. One day I might be writing hardware-level code with microcontrollers, and the next day designing modern mobile interfaces or building database architectures. I am focused on continuous learning and flexibly transitioning between different platforms.",
-  "btn_cv": "📄 Download My CV",
-  "btn_contact": "✉️ Contact Me",
-
+  "about": "I build mobile, web, embedded and game projects. From microcontrollers to pixel worlds.",
+  "btn_cv": "Download My CV",
+  "btn_contact": "Contact Me",
   "projects_heading": "Selected Projects & Works",
-
   "game_title": "Cinder Road",
   "game_desc": "A pixel art action platformer I am building with Godot: 5 chapters, 5 bosses and a 1v1 duel over the local network. For Android, coming soon to Google Play.",
-  "game_link": "🎮 Visit the Game Page",
-  
+  "game_link": "Visit the Game Page",
   "project_1_title": "NodeMCU Smart Remote",
   "project_1_desc": "Controlling an IR sensor device by sending user commands from a mobile app I designed with Flutter to an IR LED via a NodeMCU microcontroller board. Additionally, by obtaining the correct signal in this project, you can send commands to any IR sensor device you want.",
   "project_1_tag_1": "C++",
   "project_1_tag_2": "NodeMCU",
   "project_1_tag_3": "Flutter",
   "project_1_tag_4": "IoT / Hardware",
-
   "project_2_title": "DevDiary",
   "project_2_desc": "A full-stack smart notepad that records daily software development notes to a database via an API, analyzes them using a local LLM (Llama 3.2) without relying on external services, and automatically generates weekly reports using scheduled tasks (cron jobs).",
   "project_2_tag_1": "Python & FastAPI",
@@ -26,7 +22,6 @@
   "project_2_tag_4": "Vanilla JS",
   "project_2_tag_5": "Automation (Cron Job)",
   "project_2_tag_6": "Full-Stack Development",
-
   "project_3_title": "Examify",
   "project_3_desc": "An exam preparation mobile application running on the Flutter framework, where users can track changes in their exam results, ask questions to AI, take notes, create an account, and log in from any mobile device they want.",
   "project_3_tag_1": "Dart",
@@ -35,16 +30,33 @@
   "project_3_tag_4": "API Integration",
   "project_3_tag_5": "Llama",
   "project_3_tag_6": "Mobile App Development",
-
   "project_4_title": "Arduino & Bluetooth Car Workshop",
-  "project_4_desc" : "A hands-on Arduino and Bluetooth-controlled car development training provided to a group of 80 people.",
+  "project_4_desc": "A hands-on Arduino and Bluetooth-controlled car development training provided to a group of 80 people.",
   "project_4_tag_1": "Arduino",
   "project_4_tag_2": "C++",
   "project_4_tag_3": "Electronic Circuit Design",
   "project_4_tag_4": "Teaching / Leadership.",
-
   "writing_heading": "Articles & Publications",
   "writing_1_title": "What is Arduino? A Clear Guide for Beginners in Embedded Systems",
   "writing_1_desc": "In this article, I explained simply and clearly what Arduino is, how it works, and why it is one of the most popular platforms to start with embedded systems.",
-  "writing_1_link": "🔗 Read Article"
+  "writing_1_link": "Read Article",
+  "nav_projects": "Projects",
+  "nav_writing": "Writing",
+  "nav_badges": "Badges",
+  "nav_contact": "Contact",
+  "btn_projects": "My Projects",
+  "btn_play": "Want to play?",
+  "badges_heading": "Badges",
+  "badge_link": "Verify on Credly",
+  "hud_stars": "Stars",
+  "hud_hint": "← → walk, ↑ jump, ↓ drop, Esc quit",
+  "hud_done": "You got them all! See the real game",
+  "hud_exit": "Quit",
+  "footer_line": "Let's build something together.",
+  "code_link": "GitHub",
+  "demo_link": "Live Demo",
+  "project_5_title": "AWS Racer",
+  "project_5_desc": "A real-time browser racing game that turns your phone into the controller. Scan the QR code and play; scores live in the cloud. Built for an event booth.",
+  "project_7_title": "Local RAG Application",
+  "project_7_desc": "A RAG application that answers questions about your documents and runs entirely on your own computer. My Microsoft Summer School 2025 graduation project."
 }

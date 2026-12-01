@@ -1,23 +1,19 @@
 {
   "name": "Safa Berberoğlu",
   "title": "Bilgisayar Mühendisliği Öğrencisi",
-  "about": "Fiziksel dünya ile dijital dünya arasında köprüler kuran, çok yönlü bir geliştiriciyim. Projelerimde Mobil, Web ve IoT teknolojilerini dengeli bir şekilde harmanlıyorum. Bir gün mikrodenetleyicilerle donanım seviyesinde kod yazarken, ertesi gün modern mobil arayüzler tasarlıyor veya veritabanı mimarileri kurguluyorum. Sürekli öğrenmeye ve farklı platformlar arasında esnekçe geçiş yapmaya odaklıyım.",
-  "btn_cv": "📄 CV'mi İndir",
-  "btn_contact": "✉️ İletişime Geç",
-
+  "about": "Mobil, web, gömülü sistem ve oyun geliştiriyorum. Mikrodenetleyiciden piksel dünyalarına.",
+  "btn_cv": "CV'mi İndir",
+  "btn_contact": "İletişime Geç",
   "projects_heading": "Seçili Projeler & Çalışmalar",
-
   "game_title": "Cinder Road",
   "game_desc": "Godot ile geliştirdiğim piksel sanat aksiyon platform oyunu: 5 bölüm, 5 boss ve yerel ağda 1'e 1 düello. Android için, Google Play'de yakında.",
-  "game_link": "🎮 Oyun Sayfasına Git",
-  
+  "game_link": "Oyun Sayfasına Git",
   "project_1_title": "NodeMCU Akıllı Kumanda",
   "project_1_desc": "Flutter ile tasarladığım mobil uygulama üzerinden kullanıcıdan alınan komutların NodeMCU mikrodenetleyici kartı ile IR ledine gönderilerek IR sensörlü cihazın kontrolü. Ayrıca bu projede doğru sinyali elde ederek istediğin herhangi bir IR senörlü cihaza komut gönderebilirsin.",
   "project_1_tag_1": "C++",
   "project_1_tag_2": "NodeMCU",
   "project_1_tag_3": "Flutter",
   "project_1_tag_4": "IoT / Donanım",
-
   "project_2_title": "DevDiary",
   "project_2_desc": "Yazılım geliştirme süreçlerinde alınan günlük notları API üzerinden veritabanına kaydeden, hiçbir dış servise ihtiyaç duymadan yerel LLM (Llama 3.2) ile bu notları analiz eden ve zamanlanmış görevlerle (cron job) otomatik haftalık raporlar oluşturan full-stack akıllı not defteri.",
   "project_2_tag_1": "Python & FastAPI",
@@ -26,7 +22,6 @@
   "project_2_tag_4": "Vanilla JS",
   "project_2_tag_5": "Otomasyon (Cron Job)",
   "project_2_tag_6": "Full-Stack Geliştirme",
-
   "project_3_title": "Examify",
   "project_3_desc": "Flutter çalışma ortamı üzerinde çalışan kullanıcıların sınav sonuçlarındaki değişimleri görebilecekleri, yapay zekaya soru sorabilecekleri, not alabilecekleri, hesap oluşturup istedikleri mobil cihazdan giriş yapbilecekleri bir sınava hazırlık mobil uygulaması.",
   "project_3_tag_1": "Flutter",
@@ -35,17 +30,33 @@
   "project_3_tag_4": "API Entegrasyonu",
   "project_3_tag_5": "Llama",
   "project_3_tag_6": "Mobil Uygulama Geliştirme",
-
   "project_4_title": "Arduino & Bluetooth Araç Atölyesi",
-  "project_4_desc" : "80 kişilik bir gruba uygulamalı olarak verilen Arduino ile Bluetooth kontrollü araç geliştirme eğitimi.",
+  "project_4_desc": "80 kişilik bir gruba uygulamalı olarak verilen Arduino ile Bluetooth kontrollü araç geliştirme eğitimi.",
   "project_4_tag_1": "Arduino",
   "project_4_tag_2": "C++",
   "project_4_tag_3": "Elektronik Devre Tasarımı",
   "project_4_tag_4": "Eğitmenlik / Liderlik.",
-
   "writing_heading": "Yazılarım & Makaleler",
   "writing_1_title": "Arduino Nedir? Gömülü Sistemlere Yeni Başlayanlar İçin Anlaşılır Rehber",
   "writing_1_desc": "Arduino’nun ne olduğu, nasıl çalıştığı ve neden gömülü sistemlere başlamak için en popüler platformlardan biri olduğunu bu yazıda basit ve anlaşılır şekilde anlattım.",
-  "writing_1_link": "🔗 Yazıma Git"
-
+  "writing_1_link": "Yazıma Git",
+  "nav_projects": "Projeler",
+  "nav_writing": "Yazılar",
+  "nav_badges": "Rozetler",
+  "nav_contact": "İletişim",
+  "btn_projects": "Projelerim",
+  "btn_play": "Oynamak ister misin?",
+  "badges_heading": "Rozetler",
+  "badge_link": "Credly'de doğrula",
+  "hud_stars": "Yıldız",
+  "hud_hint": "← → yürü, ↑ zıpla, ↓ in, Esc çık",
+  "hud_done": "Hepsi sende! Asıl oyuna bak",
+  "hud_exit": "Çık",
+  "footer_line": "Birlikte bir şeyler yapalım.",
+  "code_link": "GitHub",
+  "demo_link": "Canlı Demo",
+  "project_5_title": "AWS Racer",
+  "project_5_desc": "Telefonu kumandaya çeviren, tarayıcıda gerçek zamanlı yarış oyunu. QR kodu okut, telefonunla oyna; skorlar bulutta. Etkinlik standı için geliştirdim.",
+  "project_7_title": "Yerel RAG Uygulaması",
+  "project_7_desc": "Belgelerine soru sorabildiğin, tamamen kendi bilgisayarında çalışan RAG uygulaması. Microsoft Summer School 2025 bitirme projem."
 }
