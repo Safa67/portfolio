@@ -17,31 +17,31 @@
         body { max-width: 900px; margin: 0 auto; padding: 4% 6%; }
         img { max-width: 100%; }
         .switch { display: flex; gap: 8px; justify-content: flex-end; margin-bottom: 12px; }
-        .switch button { background: #1c1c1c; color: #e0e0e0; border: 1px solid #333; padding: 6px 14px; cursor: pointer; font-family: inherit; border-radius: 4px; }
-        .switch button.active { background: #00ffcc; color: #121212; border-color: #00ffcc; }
+        .switch button { background: var(--surface); color: var(--text); border: 1px solid var(--line); padding: 6px 14px; cursor: pointer; font-family: inherit; border-radius: 4px; }
+        .switch button.active { background: var(--ember); color: #1a0d06; border-color: var(--ember); }
         .js [data-lang] { display: none; }
         .js [data-lang].show { display: block; }
-        .hero img { width: 100%; height: auto; border-radius: 6px; border: 1px solid #333; display: block; }
+        .hero img { width: 100%; height: auto; border-radius: 6px; border: 1px solid var(--line); display: block; }
         .tagline { font-size: 1.15rem; margin: 1.2em 0 0.4em; }
-        .status { display: inline-block; border: 1px solid #00ffcc; color: #00ffcc; padding: 6px 14px; border-radius: 4px; margin: 0.6em 0 1em; }
-        h2 { font-size: 1.15rem; color: #00ffcc; margin-top: 1.8em; }
+        .status { display: inline-block; border: 1px solid var(--ember); color: var(--ember); padding: 6px 14px; border-radius: 4px; margin: 0.6em 0 1em; }
+        h2 { font-size: 1.15rem; color: var(--ember); margin-top: 1.8em; }
         .facts { padding-left: 1.2em; }
         .shots { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin: 1.5em 0; }
-        .shots img { width: 100%; height: auto; border-radius: 4px; border: 1px solid #333; display: block; }
-        .links a { color: #00ffcc; margin-right: 1.2em; display: inline-block; }
+        .shots img { width: 100%; height: auto; border-radius: 4px; border: 1px solid var(--line); display: block; }
+        .links a { color: var(--ember); margin-right: 1.2em; display: inline-block; }
         .shots a { display: block; cursor: zoom-in; }
-        .shots a:hover img, .shots a:focus-visible img { border-color: #00ffcc; }
-        .video { position: relative; display: block; aspect-ratio: 16 / 9; margin: 0.8em 0 0.4em; border: 1px solid #333; border-radius: 6px; overflow: hidden; background: #000; }
+        .shots a:hover img, .shots a:focus-visible img { border-color: var(--ember); }
+        .video { position: relative; display: block; aspect-ratio: 16 / 9; margin: 0.8em 0 0.4em; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; background: #000; }
         .video img { width: 100%; height: 100%; object-fit: cover; opacity: 0.75; }
-        .video span { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); background: #00ffcc; color: #121212; font-weight: bold; padding: 12px 22px; border-radius: 6px; white-space: nowrap; }
+        .video span { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); background: var(--ember); color: #1a0d06; font-weight: bold; padding: 12px 22px; border-radius: 6px; white-space: nowrap; }
         .video:hover img { opacity: 0.9; }
         .video iframe { width: 100%; height: 100%; border: 0; }
         .lightbox { border: 0; padding: 0; background: transparent; max-width: 96vw; max-height: 96vh; overflow: visible; }
         .lightbox::backdrop { background: rgba(0, 0, 0, 0.92); }
         .lightbox img { display: block; max-width: 96vw; max-height: 82vh; width: auto; height: auto; border-radius: 4px; }
         .lightbox div { display: flex; justify-content: center; gap: 12px; margin-top: 10px; }
-        .lightbox button { background: #1c1c1c; color: #e0e0e0; border: 1px solid #333; border-radius: 4px; font: inherit; font-size: 1.3rem; min-width: 56px; padding: 6px 14px; cursor: pointer; }
-        .lightbox button:hover { border-color: #00ffcc; }
+        .lightbox button { background: var(--surface); color: var(--text); border: 1px solid var(--line); border-radius: 4px; font: inherit; font-size: 1.3rem; min-width: 56px; padding: 6px 14px; cursor: pointer; }
+        .lightbox button:hover { border-color: var(--ember); }
         @media (max-width: 560px) { .shots { grid-template-columns: 1fr; } }
     </style>
     <script>document.documentElement.className = 'js';</script>
