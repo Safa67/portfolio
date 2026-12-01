@@ -181,7 +181,7 @@ section > h2::before { content: '▸ '; color: var(--moon); }
 
 .card .links { display: flex; flex-wrap: wrap; gap: 10px; }
 
-.grid > .card:not(.featured) { display: flex; flex-direction: column; }
+.grid > .card:not(.featured):not(.badge) { display: flex; flex-direction: column; }
 
 .card .links { margin-top: auto; }
 
