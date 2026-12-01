@@ -18,10 +18,10 @@
 
   <div class="lang-switcher">
     <button onclick="changeLanguage('tr')" id="btn-tr" class="lang-btn">
-      <img src="https://flagcdn.com/w40/tr.png" alt="Türkçe">
+      <img src="flags/tr.svg" alt="Türkçe">
     </button>
     <button onclick="changeLanguage('en')" id="btn-en" class="lang-btn">
-      <img src="https://flagcdn.com/w40/gb.png" alt="English">
+      <img src="flags/gb.svg" alt="English">
     </button>
   </div>
 
@@ -40,7 +40,18 @@
 
   <section id="projects">
       <h2 data-i18n="projects_heading">Seçili Projeler & Çalışmalar</h2>
-      
+
+      <div class="project-card">
+          <h3 data-i18n="game_title">Cinder Road</h3>
+          <p data-i18n="game_desc">Godot ile geliştirdiğim piksel sanat aksiyon platform oyunu: 5 bölüm, 5 boss ve yerel ağda 1'e 1 düello. Android için, Google Play'de yakında.</p>
+          <div class="tech-tags">
+              <span class="tech-tag">Godot</span>
+              <span class="tech-tag">GDScript</span>
+              <span class="tech-tag">Android</span>
+          </div>
+          <a href="cinder-road/" class="btn" data-i18n="game_link">🎮 Oyun Sayfasına Git</a>
+      </div>
+
       <div class="project-card">
           <h3 data-i18n="project_1_title">NodeMCU akıllı kumanda projesi</h3> 
           <p data-i18n="project_1_desc">Flutter ile tasarladığım mobil uygulama üzerinden kullanıcıdan alınan komutların NodeMCU mikrodenetleyici kartı ile IR ledine gönderilerek IR sensörlü cihazın kontrolü. Ayrıca bu projede doğru sinyali elde ederek istediğin herhangi bir IR senörlü cihaza komut gönderebilirsin.</p>
@@ -140,9 +151,9 @@
     });
   </script>
 
-<div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="6ff77afe-1e74-404c-b548-df29f31858cc" data-share-badge-host="https://www.credly.com"></div><script type="text/javascript" async src="//cdn.credly.com/assets/utilities/embed.js"></script>
+<div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="6ff77afe-1e74-404c-b548-df29f31858cc" data-share-badge-host="https://www.credly.com"></div>
 
-<div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="641ca09d-adb9-4a20-b4cf-438ef4a62b20" data-share-badge-host="https://www.credly.com"></div><script type="text/javascript" async src="//cdn.credly.com/assets/utilities/embed.js"></script>
+<div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="641ca09d-adb9-4a20-b4cf-438ef4a62b20" data-share-badge-host="https://www.credly.com"></div><script type="text/javascript" async src="https://cdn.credly.com/assets/utilities/embed.js"></script>
 
 </body>
 </html>

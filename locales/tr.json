@@ -7,6 +7,10 @@
 
   "projects_heading": "Seçili Projeler & Çalışmalar",
 
+  "game_title": "Cinder Road",
+  "game_desc": "Godot ile geliştirdiğim piksel sanat aksiyon platform oyunu: 5 bölüm, 5 boss ve yerel ağda 1'e 1 düello. Android için, Google Play'de yakında.",
+  "game_link": "🎮 Oyun Sayfasına Git",
+  
   "project_1_title": "NodeMCU Akıllı Kumanda",
   "project_1_desc": "Flutter ile tasarladığım mobil uygulama üzerinden kullanıcıdan alınan komutların NodeMCU mikrodenetleyici kartı ile IR ledine gönderilerek IR sensörlü cihazın kontrolü. Ayrıca bu projede doğru sinyali elde ederek istediğin herhangi bir IR senörlü cihaza komut gönderebilirsin.",
   "project_1_tag_1": "C++",
