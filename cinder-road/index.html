@@ -4,50 +4,206 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Cinder Road - Piksel sanat aksiyon platform oyunu</title>
-    <meta name="description" content="Cinder Road: 5 bölüm, 5 boss, kanca ve kalkanlı piksel sanat aksiyon platform oyunu. Android için.">
+    <meta name="description" content="Cinder Road: 5 bölüm, 5 boss, kanca ve kalkanlı piksel sanat aksiyon platform oyunu. A pixel art action platformer for Android.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://safaberberoglu.dev/cinder-road/">
     <meta property="og:title" content="Cinder Road">
-    <meta property="og:description" content="Kız kardeşini kurtar:piksel sanat aksiyon platform oyunu. Android için.">
+    <meta property="og:description" content="Piksel sanat aksiyon platform oyunu. A pixel art action platformer. Android.">
     <meta property="og:image" content="https://safaberberoglu.dev/cinder-road/img/banner.jpg">
+    <meta name="twitter:card" content="summary_large_image">
     <link rel="icon" type="image/png" href="../programmer.png">
     <link rel="stylesheet" href="../style.css">
     <style>
         body { max-width: 900px; margin: 0 auto; padding: 4% 6%; }
+        img { max-width: 100%; }
+        .switch { display: flex; gap: 8px; justify-content: flex-end; margin-bottom: 12px; }
+        .switch button { background: #1c1c1c; color: #e0e0e0; border: 1px solid #333; padding: 6px 14px; cursor: pointer; font-family: inherit; border-radius: 4px; }
+        .switch button.active { background: #00ffcc; color: #121212; border-color: #00ffcc; }
+        .js [data-lang] { display: none; }
+        .js [data-lang].show { display: block; }
         .hero img { width: 100%; height: auto; border-radius: 6px; border: 1px solid #333; display: block; }
         .tagline { font-size: 1.15rem; margin: 1.2em 0 0.4em; }
         .status { display: inline-block; border: 1px solid #00ffcc; color: #00ffcc; padding: 6px 14px; border-radius: 4px; margin: 0.6em 0 1em; }
+        h2 { font-size: 1.15rem; color: #00ffcc; margin-top: 1.8em; }
+        .facts { padding-left: 1.2em; }
         .shots { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin: 1.5em 0; }
         .shots img { width: 100%; height: auto; border-radius: 4px; border: 1px solid #333; display: block; }
-        .facts { padding-left: 1.2em; }
-        .links a { color: #00ffcc; margin-right: 1.2em; }
+        .links a { color: #00ffcc; margin-right: 1.2em; display: inline-block; }
+        .shots a { display: block; cursor: zoom-in; }
+        .shots a:hover img, .shots a:focus-visible img { border-color: #00ffcc; }
+        .video { position: relative; display: block; aspect-ratio: 16 / 9; margin: 0.8em 0 0.4em; border: 1px solid #333; border-radius: 6px; overflow: hidden; background: #000; }
+        .video img { width: 100%; height: 100%; object-fit: cover; opacity: 0.75; }
+        .video span { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); background: #00ffcc; color: #121212; font-weight: bold; padding: 12px 22px; border-radius: 6px; white-space: nowrap; }
+        .video:hover img { opacity: 0.9; }
+        .video iframe { width: 100%; height: 100%; border: 0; }
+        .lightbox { border: 0; padding: 0; background: transparent; max-width: 96vw; max-height: 96vh; overflow: visible; }
+        .lightbox::backdrop { background: rgba(0, 0, 0, 0.92); }
+        .lightbox img { display: block; max-width: 96vw; max-height: 82vh; width: auto; height: auto; border-radius: 4px; }
+        .lightbox div { display: flex; justify-content: center; gap: 12px; margin-top: 10px; }
+        .lightbox button { background: #1c1c1c; color: #e0e0e0; border: 1px solid #333; border-radius: 4px; font: inherit; font-size: 1.3rem; min-width: 56px; padding: 6px 14px; cursor: pointer; }
+        .lightbox button:hover { border-color: #00ffcc; }
         @media (max-width: 560px) { .shots { grid-template-columns: 1fr; } }
     </style>
+    <script>document.documentElement.className = 'js';</script>
 </head>
 <body>
 <main>
-  <div class="hero"><img src="img/banner.jpg" alt="Cinder Road"></div>
-
-  <p class="tagline">Köyün yakıldı. Kız kardeşin kaçırıldı. Elinde bir yumruk ve geri dönüşü olmayan bir yol var.</p>
-  <div class="status">Android: Google Play'de yakında</div>
-
-  <ul class="facts">
-    <li>Piksel sanat aksiyon platform oyunu: 5 bölüm, 5 boss</li>
-    <li>Her boss yeni bir yetenek verir: çift zıplama, pompalı tüfek, kanca, kalkan</li>
-    <li>Aynı Wi-Fi'daki bir arkadaşınla 1'e 1 yerel düello</li>
-    <li>Reklam yok, satın alma yok, hesap yok</li>
-  </ul>
-
-  <div class="shots">
-    <img src="img/village.jpg" alt="Yanan köy" loading="lazy">
-    <img src="img/foundry.jpg" alt="Dökümhane" loading="lazy">
-    <img src="img/mountain.jpg" alt="Dağ yolu" loading="lazy">
-    <img src="img/forest.jpg" alt="Bataklık" loading="lazy">
+  <div class="switch">
+    <button id="btn-tr" type="button" onclick="setLang('tr')">Türkçe</button>
+    <button id="btn-en" type="button" onclick="setLang('en')">English</button>
   </div>
 
-  <p class="links">
-    <a href="privacy/">Gizlilik politikası</a>
+  <div class="hero"><img src="img/banner.jpg" alt="Cinder Road"></div>
+
+  <div data-lang="tr" lang="tr">
+    <p class="tagline">Köyün yakıldı. Kız kardeşin kaçırıldı. Elinde bir yumruk ve geri dönüşü olmayan bir yol var.</p>
+    <div class="status">Android: Google Play'de yakında</div>
+
+    <a class="video" href="https://www.youtube.com/watch?v=35Hzv_PBgEM" data-video="35Hzv_PBgEM" data-title="Cinder Road fragmanı">
+      <img src="img/village.jpg" alt="" width="1280" height="720">
+      <span>&#9654; Fragmanı izle</span>
+    </a>
+
+    <h2>Yolun sonuna kadar savaş</h2>
+    <ul class="facts">
+      <li>Piksel sanat aksiyon platform oyunu: 5 bölüm, 5 boss</li>
+      <li>Boss'ları yendikçe yeni güçler: çift zıplama, pompalı tüfek, kanca, kalkan</li>
+      <li>Her düşmanın bir kuralı var: Sis Gölgesi'ne pompalı lazım, zırhlı bekçiye arkadan vurulur</li>
+      <li>Gizli yerler, sandıklar, yıldız parçaları ve üç zorluk seviyesi</li>
+    </ul>
+
+    <h2>Arkadaşınla düello</h2>
+    <p>Aynı Wi-Fi'daki bir arkadaşınla 1'e 1: can yok, rakibini arenadan düşür. Yalnızsan botlara karşı oyna.</p>
+
+    <h2>Telefona göre yapıldı</h2>
+    <ul class="facts">
+      <li>Üç dokunmatik düzen ve Bluetooth gamepad desteği</li>
+      <li>Hikâye internetsiz oynanır</li>
+      <li>8 dil. Reklam yok, satın alma yok, hesap yok</li>
+    </ul>
+  </div>
+
+  <div data-lang="en" lang="en">
+    <p class="tagline">Your village burned. Your sister was taken. All you have are your fists and a road with no way back.</p>
+    <div class="status">Android: coming soon to Google Play</div>
+
+    <a class="video" href="https://www.youtube.com/watch?v=Xkmlm_MXbhA" data-video="Xkmlm_MXbhA" data-title="Cinder Road trailer">
+      <img src="img/village.jpg" alt="" width="1280" height="720">
+      <span>&#9654; Watch the trailer</span>
+    </a>
+
+    <h2>Fight to the end of the road</h2>
+    <ul class="facts">
+      <li>A pixel art action platformer: 5 chapters, 5 bosses</li>
+      <li>Beating bosses gives you new powers: double jump, shotgun, grapple, shield</li>
+      <li>Every enemy has a rule: the Mist Wraith needs the shotgun, the armoured guard must be hit from behind</li>
+      <li>Secret spots, hidden chests, star shards and three difficulty levels</li>
+    </ul>
+
+    <h2>Duel a friend</h2>
+    <p>1v1 with a friend on the same Wi-Fi: no health, knock your rival off the arena. Playing alone? Face the bots.</p>
+
+    <h2>Built for phones</h2>
+    <ul class="facts">
+      <li>Three touch layouts and Bluetooth gamepad support</li>
+      <li>The story plays offline</li>
+      <li>8 languages. No ads, no in-app purchases, no account</li>
+    </ul>
+  </div>
+
+  <div class="shots">
+    <a href="img/village.jpg"><img src="img/village.jpg" alt="Yanan köy / Burning village" width="1280" height="720" loading="lazy"></a>
+    <a href="img/boss.jpg"><img src="img/boss.jpg" alt="Boss dövüşü / Boss fight" width="1280" height="720" loading="lazy"></a>
+    <a href="img/safak.jpg"><img src="img/safak.jpg" alt="Taht salonu / Throne room" width="1280" height="720" loading="lazy"></a>
+    <a href="img/grapple.jpg"><img src="img/grapple.jpg" alt="Kanca / Grapple" width="1280" height="720" loading="lazy"></a>
+    <a href="img/foundry.jpg"><img src="img/foundry.jpg" alt="Dökümhane / Foundry" width="1280" height="720" loading="lazy"></a>
+    <a href="img/mountain.jpg"><img src="img/mountain.jpg" alt="Dağ yolu / Mountain path" width="1280" height="720" loading="lazy"></a>
+    <a href="img/forest.jpg"><img src="img/forest.jpg" alt="Bataklık / Swamp" width="1280" height="720" loading="lazy"></a>
+    <a href="img/lan.jpg"><img src="img/lan.jpg" alt="LAN düellosu / LAN duel" width="1280" height="720" loading="lazy"></a>
+  </div>
+
+  <p class="links" data-lang="tr" lang="tr">
+    <a href="privacy/#tr">Gizlilik politikası</a>
     <a href="mailto:work@safaberberoglu.dev">İletişim</a>
     <a href="../index.html">&larr; safaberberoglu.dev</a>
   </p>
+  <p class="links" data-lang="en" lang="en">
+    <a href="privacy/#en">Privacy policy</a>
+    <a href="mailto:work@safaberberoglu.dev">Contact</a>
+    <a href="../index.html">&larr; safaberberoglu.dev</a>
+  </p>
 </main>
+
+<dialog class="lightbox" aria-label="Görsel / Image">
+  <img src="data:," alt="">
+  <div>
+    <button type="button" data-step="-1" aria-label="Önceki / Previous">&#8249;</button>
+    <button type="button" data-close aria-label="Kapat / Close">&#10005;</button>
+    <button type="button" data-step="1" aria-label="Sonraki / Next">&#8250;</button>
+  </div>
+</dialog>
+
+<script>
+  function setLang(lang) {
+    document.querySelectorAll('[data-lang]').forEach(function (el) {
+      el.classList.toggle('show', el.getAttribute('data-lang') === lang);
+    });
+    ['tr', 'en'].forEach(function (l) {
+      document.getElementById('btn-' + l).classList.toggle('active', l === lang);
+    });
+    document.documentElement.lang = lang;
+    document.querySelectorAll('[data-lang]:not(.show) iframe').forEach(function (f) { f.src = f.src.replace('autoplay=1', 'autoplay=0'); });
+    if (history.replaceState) history.replaceState(null, '', '#' + lang);
+  }
+  // Screenshots open large; arrows, keys and the backdrop work. Without <dialog> the plain link opens the file.
+  (function () {
+    var box = document.querySelector('.lightbox');
+    if (!box.showModal) return;
+    var big = box.querySelector('img');
+    var links = Array.prototype.slice.call(document.querySelectorAll('.shots a'));
+    var at = 0;
+    function show(i) {
+      at = (i + links.length) % links.length;
+      big.src = links[at].href;
+      big.alt = links[at].querySelector('img').alt;
+    }
+    links.forEach(function (link, i) {
+      link.addEventListener('click', function (e) { e.preventDefault(); show(i); box.showModal(); });
+    });
+    box.addEventListener('click', function (e) {
+      var step = e.target.getAttribute('data-step');
+      if (step) show(at + Number(step));
+      else if (e.target === box || e.target.hasAttribute('data-close')) box.close();
+    });
+    box.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowLeft') show(at - 1);
+      if (e.key === 'ArrowRight') show(at + 1);
+    });
+  })();
+
+  // YouTube is only contacted after the visitor presses play.
+  document.querySelectorAll('[data-video]').forEach(function (link) {
+    link.addEventListener('click', function (e) {
+      e.preventDefault();
+      var frame = document.createElement('iframe');
+      frame.src = 'https://www.youtube-nocookie.com/embed/' + link.getAttribute('data-video') + '?autoplay=1&rel=0';
+      frame.title = link.getAttribute('data-title');
+      frame.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+      frame.allowFullscreen = true;
+      var holder = document.createElement('div');
+      holder.className = 'video';
+      holder.appendChild(frame);
+      link.replaceWith(holder);
+    });
+  });
+
+  (function () {
+    var fromHash = location.hash.replace('#', '');
+    var saved = null;
+    try { saved = localStorage.getItem('lang'); } catch (e) {}
+    var wanted = fromHash || saved || (navigator.language || 'tr').slice(0, 2);
+    setLang(wanted === 'tr' ? 'tr' : 'en');
+  })();
+</script>
 </body>
 </html>

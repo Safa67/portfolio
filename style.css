@@ -1,7 +1,7 @@
 body {
     background-color: #121212;
     color: #e0e0e0;
-    font-family: 'Courier New', Courier, monospace;
+    font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
     line-height: 1.6;
     margin: 0;
     padding: 5% 15%;
@@ -216,4 +216,18 @@ h2, h3 {
 
 
 
+}
+
+/* Phones: narrower side padding, nothing wider than the screen */
+@media (max-width: 700px) {
+    body { padding: 6% 6%; }
+    h1 { font-size: 1.6rem; }
+    h2 { font-size: 1.2rem; }
+    .project-card { padding: 16px; }
+    .btn { margin-right: 8px; }
+}
+
+/* Monospace stays as the site's character on titles, buttons and tags; running text is sans */
+h1, h2, h3, .btn, .tech-tag, .status, .switch button, .video span {
+    font-family: 'Courier New', Courier, monospace;
 }

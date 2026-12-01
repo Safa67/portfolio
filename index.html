@@ -4,6 +4,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Safa Berberoğlu - Computer Engineering Portfolio</title>
+    <meta name="description" content="Safa Berberoğlu: bilgisayar mühendisliği öğrencisi. Mobil, web, IoT ve oyun projeleri.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://safaberberoglu.dev/">
+    <meta property="og:title" content="Safa Berberoğlu - Portfolio">
+    <meta property="og:description" content="Safa Berberoğlu: bilgisayar mühendisliği öğrencisi. Mobil, web, IoT ve oyun projeleri.">
+    <meta property="og:image" content="https://safaberberoglu.dev/image.png">
+    <meta name="twitter:card" content="summary">
     <link rel="icon" type="image/png" href="programmer.png">
     <link rel="stylesheet" href="style.css">
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-7N4E5SL2SE"></script>
@@ -146,7 +153,8 @@
     }
 
     document.addEventListener('DOMContentLoaded', () => {
-      const savedLang = localStorage.getItem('lang') || 'tr'; 
+      const browserLang = (navigator.language || 'tr').slice(0, 2) === 'tr' ? 'tr' : 'en';
+      const savedLang = localStorage.getItem('lang') || browserLang;
       loadLanguage(savedLang); 
     });
   </script>
