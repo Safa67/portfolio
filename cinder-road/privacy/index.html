@@ -35,7 +35,7 @@
 
   <article data-lang="tr" lang="tr">
     <h1>Cinder Road: Gizlilik Politikası</h1>
-    <p>Son güncelleme: 28 Kasım 2026</p>
+    <p>Son güncelleme: 7 Aralık 2026</p>
     <p>Bu politika, <strong>Cinder Road</strong> adlı Android oyununun (paket adı <code>dev.safaberberoglu.cinderroad</code>) verilerinizi nasıl ele aldığını açıklar. Geliştirici: <strong>Safa Berberoglu</strong>. İletişim: <a href="mailto:work@safaberberoglu.dev">work@safaberberoglu.dev</a>.</p>
 
     <h2>Kısaca</h2>
@@ -47,11 +47,16 @@
     <h2>İki oyunculu yerel ağ modu (LAN 1v1)</h2>
     <p>Ana menüdeki "LAN 1v1" modu, <strong>aynı yerel ağdaki (Wi-Fi) iki cihazı doğrudan birbirine</strong> bağlar. Oda kurduğunuzda oyun, aynı ağdaki cihazlara oda adı olarak telefonunuzun model adını yayınlar. Bağlantı kurulunca oyuncu adınız (boş bırakırsanız telefon modeli), seçtiğiniz görünüm ve oyun durumu karşı cihaza gönderilir; cihazlar birbirlerinin ağ adresini normal bağlantının gereği olarak görür. Bu veri <strong>bizim sunucumuza gitmez</strong>, biz almayız ve saklamayız. Mod yalnız siz başlattığınızda çalışır.</p>
 
+    <h2>Hatırlatma bildirimleri (isteğe bağlı)</h2>
+    <p>Oyuna bir süre dönmezseniz, <strong>izin verdiyseniz</strong>, oyun en fazla günde bir kez "Elif kurtarılmayı bekliyor" gibi kısa bir hatırlatma bildirimi gösterebilir. Bildirimler <strong>yalnız cihazınızda zamanlanır</strong>: bir sunucu ya da hesap yoktur, bu amaçla hiçbir veri gönderilmez. Android 13 ve üstünde izin oyun ilk açıldığında sorulur; reddedebilirsiniz. Bildirimleri istediğiniz zaman ana menüdeki Ayarlar &gt; Oyun'dan ya da telefonunuzun uygulama ayarlarından kapatabilirsiniz. Oyunu açınca bekleyen bildirimler iptal edilir.</p>
+
     <h2>İzinler ve nedenleri</h2>
     <table>
       <tr><th>İzin</th><th>Neden</th></tr>
       <tr><td><code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, <code>ACCESS_WIFI_STATE</code></td><td>yalnızca yerel ağda iki oyunculu mod için</td></tr>
       <tr><td><code>VIBRATE</code></td><td>dokunma ve vuruş titreşimi (ayarlardan kapatılabilir)</td></tr>
+      <tr><td><code>POST_NOTIFICATIONS</code></td><td>isteğe bağlı hatırlatma bildirimini göstermek için (reddedilebilir, kapatılabilir)</td></tr>
+      <tr><td><code>RECEIVE_BOOT_COMPLETED</code>, <code>WAKE_LOCK</code></td><td>telefon yeniden başlayınca zamanlanmış bildirimleri yeniden kurmak ve bildirimi zamanında göstermek için</td></tr>
     </table>
     <p>Uygulama konumunuza, kişilerinize, fotoğraflarınıza, mikrofonunuza ya da kameranıza erişmez.</p>
 
@@ -70,7 +75,7 @@
 
   <article data-lang="en" lang="en">
     <h1>Cinder Road: Privacy Policy</h1>
-    <p>Last updated: November 28, 2026</p>
+    <p>Last updated: December 7, 2026</p>
     <p>This policy explains how the Android game <strong>Cinder Road</strong> (package <code>dev.safaberberoglu.cinderroad</code>) handles your data. Developer: <strong>Safa Berberoglu</strong>. Contact: <a href="mailto:work@safaberberoglu.dev">work@safaberberoglu.dev</a>.</p>
 
     <h2>In short</h2>
@@ -82,11 +87,16 @@
     <h2>Two-player local network mode (LAN 1v1)</h2>
     <p>The "LAN 1v1" mode in the main menu connects <strong>two devices on the same local (Wi-Fi) network directly to each other</strong>. When you host a room, the game broadcasts your phone's model name, as the room name, to the devices on the same network. Once connected, your player name (your phone model if you leave it empty), your chosen look and the game state are sent to the other device; the devices see each other's network address as any normal connection requires. This data <strong>does not go to our servers</strong>; we do not receive or store it. The mode only runs when you start it.</p>
 
+    <h2>Reminder notifications (optional)</h2>
+    <p>If you have not played for a while and <strong>you allow it</strong>, the game may show at most one short reminder notification per day, such as "Elif is waiting to be rescued". The notifications are <strong>scheduled only on your device</strong>: there is no server or account, and no data is sent for this. On Android 13 and up the permission is asked when the game is first opened; you can refuse it. You can switch the notifications off at any time in Settings &gt; Game in the main menu or in your phone's app settings. When you open the game, pending notifications are cancelled.</p>
+
     <h2>Permissions and why</h2>
     <table>
       <tr><th>Permission</th><th>Why</th></tr>
       <tr><td><code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, <code>ACCESS_WIFI_STATE</code></td><td>only for the two-player mode on the local network</td></tr>
       <tr><td><code>VIBRATE</code></td><td>touch and hit vibration (can be switched off in the settings)</td></tr>
+      <tr><td><code>POST_NOTIFICATIONS</code></td><td>to show the optional reminder notification (can be refused or switched off)</td></tr>
+      <tr><td><code>RECEIVE_BOOT_COMPLETED</code>, <code>WAKE_LOCK</code></td><td>to set the scheduled notifications up again after the phone restarts and to show them on time</td></tr>
     </table>
     <p>The app does not access your location, contacts, photos, microphone or camera.</p>
 
