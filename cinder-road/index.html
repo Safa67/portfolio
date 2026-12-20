@@ -23,12 +23,15 @@
         .js [data-lang].show { display: block; }
         .hero img { width: 100%; height: auto; border-radius: 6px; border: 1px solid var(--line); display: block; }
         .tagline { font-size: 1.15rem; margin: 1.2em 0 0.4em; }
-        .status { display: inline-block; border: 1px solid var(--ember); color: var(--ember); padding: 6px 14px; border-radius: 4px; margin: 0.6em 0 1em; }
         h2 { font-size: 1.15rem; color: var(--ember); margin-top: 1.8em; }
         .facts { padding-left: 1.2em; }
         .shots { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin: 1.5em 0; }
         .shots img { width: 100%; height: auto; border-radius: 4px; border: 1px solid var(--line); display: block; }
-        .links a { color: var(--ember); margin-right: 1.2em; display: inline-block; }
+        .links { flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 2.5em; padding-top: 1.8em; border-top: 1px solid var(--line); }
+        .js .links[data-lang].show { display: flex; }
+        .links a { display: inline-flex; align-items: center; gap: 10px; padding: 10px 18px; background: var(--surface); color: var(--text); border: 1px solid var(--line); border-radius: 999px; text-decoration: none; font-size: 0.95rem; transition: transform 0.15s ease, border-color 0.2s ease, box-shadow 0.2s ease; }
+        .links a:hover, .links a:focus-visible { border-color: var(--ember); transform: translateY(-3px); box-shadow: 0 8px 22px rgba(255, 138, 61, 0.22); }
+        .links svg { width: 18px; height: 18px; fill: none; stroke: var(--ember); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
         .shots a { display: block; cursor: zoom-in; }
         .shots a:hover img, .shots a:focus-visible img { border-color: var(--ember); }
         .video { position: relative; display: block; aspect-ratio: 16 / 9; margin: 0.8em 0 0.4em; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; background: #000; }
@@ -55,10 +58,12 @@
 
   <div class="hero"><img src="img/banner.jpg" alt="Cinder Road"></div>
 
-  <div data-lang="tr" lang="tr">
+  <div data-lang="tr" lang="tr" data-rise>
     <p class="tagline">Köyün yakıldı. Kız kardeşin kaçırıldı. Elinde bir yumruk ve geri dönüşü olmayan bir yol var.</p>
-    <div class="status">Android: Google Play'de yakında</div>
-
+    <a class="play" href="https://play.google.com/store/apps/details?id=dev.safaberberoglu.cinderroad&amp;pcampaignid=web_share" target="_blank" rel="noopener noreferrer">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2.6v18.8c0 .8.9 1.300 1.600.9l15.600-9.400c.7-.4.7-1.400 0-1.800L5.600 1.700C4.900 1.3 4 1.800 4 2.600z"/></svg>
+      <span><small>Hemen indir</small><strong>Google Play</strong></span>
+    </a>
     <a class="video" href="https://www.youtube.com/watch?v=35Hzv_PBgEM" data-video="35Hzv_PBgEM" data-title="Cinder Road fragmanı">
       <img src="img/village.jpg" alt="" width="1280" height="720">
       <span>&#9654; Fragmanı izle</span>
@@ -83,9 +88,13 @@
     </ul>
   </div>
 
-  <div data-lang="en" lang="en">
+  <div data-lang="en" lang="en" data-rise>
     <p class="tagline">Your village burned. Your sister was taken. All you have are your fists and a road with no way back.</p>
-    <div class="status">Android: coming soon to Google Play</div>
+    
+<a class="play" href="https://play.google.com/store/apps/details?id=dev.safaberberoglu.cinderroad&amp;pcampaignid=web_share" target="_blank" rel="noopener noreferrer">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2.6v18.8c0 .8.9 1.300 1.600.9l15.600-9.400c.7-.4.7-1.400 0-1.800L5.600 1.700C4.900 1.3 4 1.800 4 2.600z"/></svg>
+      <span><small>Get it on</small><strong>Google Play</strong></span>
+    </a>
 
     <a class="video" href="https://www.youtube.com/watch?v=Xkmlm_MXbhA" data-video="Xkmlm_MXbhA" data-title="Cinder Road trailer">
       <img src="img/village.jpg" alt="" width="1280" height="720">
@@ -123,14 +132,14 @@
   </div>
 
   <p class="links" data-lang="tr" lang="tr">
-    <a href="privacy/#tr">Gizlilik politikası</a>
-    <a href="mailto:work@safaberberoglu.dev">İletişim</a>
-    <a href="../index.html">&larr; safaberberoglu.dev</a>
+    <a href="privacy/index.html#tr"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.500-1-8-4-8-9V6z"/></svg>Gizlilik politikası</a>
+    <a href="mailto:work@safaberberoglu.dev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3zM3 7l9 7 9-7"/></svg>İletişim</a>
+    <a href="../index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8M5 9.500V21h14V9.500"/></svg>safaberberoglu.dev</a>
   </p>
   <p class="links" data-lang="en" lang="en">
-    <a href="privacy/#en">Privacy policy</a>
-    <a href="mailto:work@safaberberoglu.dev">Contact</a>
-    <a href="../index.html">&larr; safaberberoglu.dev</a>
+    <a href="privacy/index.html#en"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.500-1-8-4-8-9V6z"/></svg>Privacy policy</a>
+    <a href="mailto:work@safaberberoglu.dev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3zM3 7l9 7 9-7"/></svg>Contact</a>
+    <a href="../index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8M5 9.500V21h14V9.500"/></svg>safaberberoglu.dev</a>
   </p>
 </main>
 
@@ -205,5 +214,6 @@
     setLang(wanted === 'tr' ? 'tr' : 'en');
   })();
 </script>
+<script src="../effects.js"></script>
 </body>
 </html>

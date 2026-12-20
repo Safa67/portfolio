@@ -6,7 +6,7 @@
   "btn_contact": "Contact Me",
   "projects_heading": "Selected Projects & Works",
   "game_title": "Cinder Road",
-  "game_desc": "A pixel art action platformer I am building with Godot: 5 chapters, 5 bosses and a 1v1 duel over the local network. For Android, coming soon to Google Play.",
+  "game_desc": "A pixel art action platformer I built with Godot: 5 chapters, 5 bosses and a 1v1 duel over the local network. For Android, now on Google Play.",
   "game_link": "Visit the Game Page",
   "project_1_title": "NodeMCU Smart Remote",
   "project_1_desc": "Controlling an IR sensor device by sending user commands from a mobile app I designed with Flutter to an IR LED via a NodeMCU microcontroller board. Additionally, by obtaining the correct signal in this project, you can send commands to any IR sensor device you want.",

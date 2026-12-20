@@ -276,3 +276,71 @@ footer .actions { margin-bottom: 24px; }
     .badge img { width: 84px; height: 84px; }
     .hud { font-size: 0.78rem; gap: 10px; }
 }
+
+/* ---------- Google Play button ---------- */
+.play {
+    position: relative;
+    overflow: hidden;
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+    margin: 0.8em 0 1.2em;
+    padding: 12px 26px 12px 20px;
+    background: var(--ember);
+    color: #1a0d06;
+    border-radius: 10px;
+    text-decoration: none;
+    font-family: var(--mono);
+    font-weight: bold;
+    line-height: 1.25;
+    animation: play-glow 2.4s ease-in-out infinite;
+    transition: transform 0.15s ease, background 0.2s ease;
+}
+
+.play:hover { background: var(--ember-hot); transform: translateY(-3px); }
+
+.play svg { width: 30px; height: 30px; flex: none; fill: currentColor; }
+
+.play small { display: block; font-size: 0.75rem; }
+
+.play strong { display: block; font-size: 1.3rem; }
+
+/* a glint that sweeps across the button */
+.play::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(110deg, transparent 35%, rgba(255, 255, 255, 0.55) 50%, transparent 65%);
+    translate: -100% 0;
+    animation: play-shine 3.2s ease-in-out infinite;
+}
+
+@keyframes play-shine { 55%, 100% { translate: 100% 0; } }
+
+@keyframes play-glow {
+    0%, 100% { box-shadow: 0 0 12px rgba(255, 138, 61, 0.3); }
+    50% { box-shadow: 0 0 34px rgba(255, 138, 61, 0.7); }
+}
+
+/* ---------- page-wide effects (effects.js) ---------- */
+.fx-progress { position: fixed; top: 0; left: 0; z-index: 35; width: 100%; height: 3px; background: linear-gradient(90deg, var(--moon), var(--ember-hot)); transform-origin: left; pointer-events: none; }
+
+.fx-embers { position: fixed; inset: 0; z-index: 20; pointer-events: none; }
+
+.card:hover { background-image: radial-gradient(260px circle at var(--mx, 50%) var(--my, 50%), rgba(255, 138, 61, 0.16), transparent), linear-gradient(160deg, var(--surface-2), var(--surface) 60%); }
+
+.shots a, .video { transition: transform 0.15s ease-out; }
+
+.fx-rise { opacity: 0; translate: 0 28px; }
+
+.fx-rise.fx-in { opacity: 1; translate: 0 0; transition: opacity 0.6s ease, translate 0.6s ease, transform 0.15s ease-out; }
+
+@media (prefers-reduced-motion: reduce) {
+    .play, .play::after { animation: none; }
+    .play::after { display: none; }
+}
+
+@media print {
+    .fx-embers, .fx-progress { display: none; }
+    .fx-rise { opacity: 1; translate: none; }
+}
